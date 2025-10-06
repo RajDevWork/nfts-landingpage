@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Art NTFs</title>
+    <link rel="shortcut icon" href="images/profile-monkey.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+         * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      outline: none;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d0d0d;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+        .header{
+            width:100%;
+            height: auto;
+            background-color: #1111;
+            color: white;
+        }
+        .nav{
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+        }
+        .menu,.search{
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            align-items: center;
+        }
+        ul > li{
+            list-style-type: none;
+        }
+        .search button{
+            background: transparent;
+            border: 1px solid yellowgreen;
+            padding: 15px;
+            border-radius: 32px;
+            color: white;
+        }
+        .search i{
+            font-size: 27px;
+        }
+        .section1{
+            text-align: center;
+        }
+        .section1 h1{
+            font-size: 50px;
+            font-weight: 300;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .section1 h2{
+            font-size: 32px;
+        }
+        .section2{
+            margin-top: 35px;
+            position: relative;
+        }
+        .section2,.first-div{
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-evenly;
+        }
+        .DV2{
+            text-align: center;
+        }
+        .DV3 > ul{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .DV3 h3{
+            font-size: 32px;
+            font-weight: 300;
+        }
+        .DV3 p{
+            font-size: 12px;
+            color: #efff35;
+            text-align: center;
+        }
+        .csLi{
+            padding-bottom: 25px;
+  border-bottom: 1px solid #efff35;
+  margin-top: 0px;
+        }
+        .middlesection{
+            background-color: black;
+            width:100%;
+            height: auto;
+            color:white;
+        }
+        .first-div{
+            padding: 40px;
+        }
+        .lftbtn,.rgtbtn{
+            padding: 10px;
+        }
+
+        .lftbtn > i,.rgtbtn >i{
+            font-size:21px
+        }
+
+        .rgtbtn{
+                background-color: white;
+                color: black;
+                border: 2px solid white;
+                border-radius: 5px;
+        }
+        .lftbtn{
+                background-color: black;
+                color: white;
+                border: 2px solid black;
+                border-radius: 5px;
+                box-shadow:-1px -1px 3px 2px #9c9b9b;
+        }
+        .second-div{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+
+        }
+        .second-div > div{
+            text-align: center;
+            position: relative;
+           
+        }
+        .second-div span{
+            background-color: #222;
+                padding: 10px;
+        border-radius: 5px;
+        left: 8px;
+        position: absolute;
+        
+        }
+        .
+       .second-div span> i{
+            color: goldenrod;
+        }
+        .second-div > div > div{
+            width:250px;
+            height: 300px;
+            background-color: #222;
+            box-shadow: 0px 0px 1px 3px #333;
+            border-radius: 5px;
+            padding: 10px;
+           
+        }
+        .hexagon{
+            clip-path: polygon(0 0px, 29% 0, 55% 14%, 100% 14%, 100% 100%, 0 100%);
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+        }
+        .hexCrl1{
+            background-color: #7c3aed;
+        }
+
+        .hexCrl2{
+            background-color: #d7ec33;
+        }
+
+        .hexCrl3{
+            background-color: #f76e38;
+        }
+        .second-div p{
+            margin: 40px 0px;
+        }
+        p>button{
+            padding: 10px 29px;
+            border-radius: 5px;
+            background: #444;
+            color: #acacac;
+            border: none;
+            
+        }
+        .btn1{
+            box-shadow: 4px 4px 0px #9156f7ba;
+        }
+
+        .btn2{
+            box-shadow: 4px 4px 0px #d7ec33e8;
+        }
+
+        .btn3{
+            box-shadow: 4px 4px 0px #f76e38f2;
+        }
+        .DV1>div >div{
+           width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  box-shadow: -3px -2px 1px #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+        }
+
+
+        .DV1>div > div img{
+           background: #2d2c2c;
+            border-radius: 50%;
+        }
+        .DV1 p{
+            margin-top: 15px;
+            font-size: 12px;
+            color: #eee;
+        }
+        .menu{
+            padding: 10px 70px;
+  background: #333;
+  border-radius: 30px;
+  gap: 40px;
+  font-weight: 400;
+        }
+        .menu >li:hover{
+            color: #efff35;
+            border-bottom: 1px solid #efff35;
+        }
+        .DV2 > img{
+           width: 554px;
+         margin-right: 90px;
+        }
+        .section2 > img{
+            position: absolute;
+  top: -66px;
+  left: 371px;
+  width: 137px;
+        }
+        .section1 span{
+            font-weight: 600;
+  color: #e0ff05;
+        }
+        .first-div{
+            position: relative;
+        }
+        .first-div>img{
+            position: absolute;
+  left: 330px;
+  width: 74px;
+  top: 89px;
+        }
+        .timeline{
+            text-align: left;
+  color: #888;
+  position: absolute;
+  top: -5px;
+  background-color: transparent!important;
+  left: 134px!important;
+  font-size: 14px!important;
+        }
+        .limitedEdition{
+            background-color: #d0fb02!important;
+  color: black!important;
+  border-radius: 0px!important;
+  position: absolute;
+  top: 55px!important;
+  left: -19px!important;
+  font-size: 12px;
+  padding: 5px!important;
+        }
+        .btm{
+            bottom: 120px;
+        }
+        .diffClr{
+            background-color: #f96a01!important;
+        }
+        .diffClr::before{
+            border-top: 9px solid #f96a01!important;
+        }
+        .limitedEdition::before{
+            content: "";
+  width: 0;
+  height: 0;
+  border-top: 9px solid #d0fb02;
+  border-left: 15px solid transparent;
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+            <!--Header section-->
+            <div class="header">
+                <div class="nav">
+                    <div><span style="font-weight: 600;">FREAKISH MIND</span></div>
+                    <div>
+                        <ul class="menu">
+                            <li>Discover</li>
+                            <li>MarketPlace</li>
+                            <li>About</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="search">
+                            <li><i class="ri-search-line"></i></li>
+                            <li><button>Connect Wallet</button></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="section1">
+                    <h1>Create, Explore & Collect <span>*</span></h1>
+                    <h2>Digital Art NTFs</h2>
+                </div>
+                <div class="section2">
+                    <img src="images/arrow.png" alt="">
+                    <div class="DV1">
+                        <div>
+                            <div>
+                                <img  width="150" height="150" src="images/profile-monkey.png" alt="">
+                            </div>
+                        </div>
+                         <p>Buy and sell NFTs from <br> the worlds top artists. More than <br>10,000 premium digital</p>
+                    </div>
+                    <div class="DV2">
+                        <img src="images/hero.png" alt="">
+                    </div>
+                    <div class="DV3">
+                        <ul>
+                            <li class="csLi">
+                                <h3>78k+</h3>
+                                <p>Active User</p>
+                            </li>
+                            <li class="csLi">
+                                <h3>27k+</h3>
+                                <p>Artist</p>
+                            </li>
+                            <li>
+                                <h3>44k+</h3>
+                                <p>Collectors</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+            <div class="middlesection">
+                <div class="first-div">
+                    <div>
+                        <span style="color: #efff35;">Trending</span>
+                        <h1 style="font-size: 32px;font-weight: 400;">Auctions</h1>
+                    </div>
+                    <img src="images/arrow.png" alt="">
+                    <div>
+                        <p>Buy and sell NFTs from the worlds top artists.<br> More than 10,000 premium digital</p>
+                    </div>
+                    <div>
+                        <button class="lftbtn"><i class="ri-arrow-left-s-line"></i></button>&nbsp;
+                        <button class="rgtbtn"><i class="ri-arrow-right-s-line"></i></button>
+                    </div>
+                </div>
+                <div class="second-div">
+                    <div>
+                        <div>
+                            <div class="hexagon hexCrl1">
+                                <img style="object-fit: cover;width: 100%;margin-top: 50px;" src="images/wcnRGi1nzgvSsoRhLhzG9Q7Bc.png" alt="">
+                            </div>
+                            <span class="btm"><i class="ri-eth-fill" style="color: goldenrod;"></i> 50 Ethereum</span>
+                            <span class="timeline"> End In <br> 2hr : 56m: 21s</span>
+                            <span class="limitedEdition"> Limited Edition</span>
+                        </div>
+                        <p>
+                            <button class="btn1">BID NOW</button>
+                        </p>
+
+                    </div>
+                    <div>
+                        <div>
+                            <div class="hexagon hexCrl2">
+                                <img style="object-fit: cover;width: 100%;margin-top: 50px;" src="images/middle.png" alt="">
+                            </div>
+                            <span class="btm"><i class="ri-eth-fill" style="color: goldenrod;"></i> 50 Ethereum</span>
+                            <span class="timeline"> End In <br> 2hr : 56m: 21s</span>
+                            <span class="limitedEdition diffClr"> Limited Edition</span>
+                        </div>
+                        <p>
+                            <button class="btn2">BID NOW</button>
+                        </p>
+
+                    </div>
+                    <div>
+                        <div>
+                            <div class="hexagon hexCrl3">
+                                <img style="object-fit: cover;width: 100%;margin-top: 50px;" src="images/LIQjMWVXaAORydqefvSfw0DKrk.png" alt="">
+                            </div>
+                            <span class="btm"><i class="ri-eth-fill " style="color: goldenrod;"></i> 50 Ethereum</span>
+                            <span class="timeline"> End In <br> 2hr : 56m: 21s</span>
+                            <span class="limitedEdition"> Limited Edition</span>
+                        </div>
+                        <p>
+                            <button class="btn3">BID NOW</button>
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+    </div>
+</body>
+</html>
